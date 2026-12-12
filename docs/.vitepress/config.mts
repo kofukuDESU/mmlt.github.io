@@ -3,6 +3,7 @@ import { defineConfig } from 'vitepress'
 export default defineConfig({
   title: "Alireza's Field Notes",
   description: "Things I found useful in life",
+  base: '/mmlt.github.io/',
   appearance: 'dark',
   lastUpdated: true,
   themeConfig: {
