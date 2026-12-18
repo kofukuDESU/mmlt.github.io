@@ -1,24 +1,25 @@
+# MMLT
+
+*Made my life tolerable.* A running log of things that turned out to be useful. Newest first.
+
+## 2026-12-19 — LocalSend: AirDrop for everything
+
+[LocalSend](https://localsend.org/) sends files between any devices on the same network — Windows, Android, iOS, Linux. No cloud, no account. ⭐
+
 ---
-layout: home
-hero:
-  name: "Alireza's Field Notes"
-  text: "Things I found useful"
-  tagline: Tools, links, habits and ideas worth keeping.
-  actions:
-    - theme: brand
-      text: Browse the notes
-      link: /software.html
-features:
-  - icon: 🩺
-    title: Health
-    details: Evidence and resources that survived my skepticism.
-    link: /health.html
-  - icon: 💻
-    title: Software
-    details: Apps and sites that respect my time.
-    link: /software.html
-  - icon: 🌱
-    title: Life
-    details: Habits, kitchen tricks, and small upgrades.
-    link: /life.html
+
+## 2026-12-13 — Instant file search on Windows
+
+[Everything](https://www.voidtools.com/) indexes your whole drive and finds any file as you type. The Windows search bar should be ashamed.
+
 ---
+
+## 2026-12-13 — Evidence, quickly
+
+⭐ [PubMed](https://pubmed.ncbi.nlm.nih.gov/) for the literature, [Cochrane](https://www.cochranelibrary.com/) for the full picture, and the [NHS A–Z](https://www.nhs.uk/conditions/) when I need something plain-language to share.
+
+---
+
+## 2026-12-13 — The 2-minute rule
+
+If it takes less than two minutes, do it now. Dishes, replies, that one form. Keeps the mental RAM clear.

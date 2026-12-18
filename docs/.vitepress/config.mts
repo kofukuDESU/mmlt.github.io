@@ -1,28 +1,19 @@
 import { defineConfig } from 'vitepress'
 
 export default defineConfig({
-  title: "Alireza's Field Notes",
-  description: "Things I found useful in life",
+  title: 'MMLT',
+  description: 'Made my life tolerable — things I found useful',
   base: '/mmlt.github.io/',
   appearance: 'dark',
   lastUpdated: true,
   themeConfig: {
     search: { provider: 'local' },
-    sidebar: [
-      {
-        text: 'Categories',
-        items: [
-          { text: '🩺 Health', link: '/health' },
-          { text: '💻 Software', link: '/software' },
-          { text: '🌱 Life', link: '/life' }
-        ]
-      }
-    ],
+    outline: { level: 2, label: 'Posts' },
     editLink: {
-      pattern: 'https://github.com/mmlt/mmlt.github.io/edit/main/docs/:path',
+      pattern: 'https://github.com/kofukuDESU/mmlt.github.io/edit/main/docs/:path',
       text: 'Edit this page on GitHub'
     },
-    outline: { level: [2, 3], label: 'On this page' },
-    socialLinks: [{ icon: 'github', link: 'https://github.com/mmlt' }]
+    socialLinks: [{ icon: 'github', link: 'https://github.com/kofukuDESU' }],
+    returnToTopLabel: 'Back to top'
   }
 })
