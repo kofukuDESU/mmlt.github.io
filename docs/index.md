@@ -8,11 +8,13 @@
 
 ---
 
-## 2026-12-18 — Where I get books
+## 2026-12-18 — Resources for Textbooks etc.
 
-- ⭐ Z-Library
-- ⭐ Libgen
-- WeLib — Anna's Archive copycat
+- ⭐ [Z-Library](https://z-library.sk/)
+- ⭐ [Libgen](https://libgen.li/)
+- [WeLib](https://welib.gl/) — Anna's Archive copycat
+
+Always consider uploading new books to these sources to make knowledge accessible for all.
 
 ---
 
