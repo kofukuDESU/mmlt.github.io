@@ -1,7 +1,7 @@
-# MMLT
+# PoML
 
-*Made my life tolerable.* everything that postpones my suicide.
-[Telegram Channel](t.me/fishtailfn) - My Telegram channel. Posting what i would have loved to be shared with myself.
+*Posts of My Life* everything that postpones my suicide.
+[Telegram Channel](https://t.me/fishtailfornow) - My Telegram channel. Posting what i would have loved to be shared with myself.
 
 ---
 
