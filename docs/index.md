@@ -12,7 +12,7 @@
 - ⭐ [Libgen](https://libgen.li/)
 - [WeLib](https://welib.gl/) — Anna's Archive copycat
 - **PAID** [Ebookrally](https://ebookrally.ir/) - Purchasing books unavailable for free download.
-- **PAID** [Copify](https://copify.ir/)) - Purchasing books unavailable for free download. mostly cheaper than Ebookrally.
+- **PAID** [Copify](https://copify.ir/) - Purchasing books unavailable for free download. mostly cheaper than Ebookrally.
 
 Always consider uploading new books to these sources to make knowledge accessible for all.
 
