@@ -8,6 +8,14 @@
 
 ---
 
+## 2026-12-18 — Where I get books
+
+- ⭐ Z-Library
+- ⭐ Libgen
+- WeLib — Anna's Archive copycat
+
+---
+
 ## 2026-12-13 — Instant file search on Windows
 
 [Everything](https://www.voidtools.com/) indexes your whole drive and finds any file as you type. The Windows search bar should be ashamed.
