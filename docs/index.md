@@ -9,10 +9,10 @@ hero:
       text: Browse the notes
       link: /software.html
 features:
-  - icon: 🩺
-    title: Health
-    details: Evidence and resources that survived my skepticism.
-    link: /health.html
+  - icon: 📖
+    title: Books
+    details: Free access to most of textbooks and novels
+    link: /books.html
   - icon: 💻
     title: Software
     details: Apps and sites that respect my time.
