@@ -12,7 +12,7 @@ export default defineConfig({
       {
         text: 'Categories',
         items: [
-          { text: '🩺 Health', link: '/health' },
+          { text: '📖 Books', link: '/books' },
           { text: '💻 Software', link: '/software' },
           { text: '🌱 Life', link: '/life' }
         ]
