@@ -18,7 +18,7 @@ Always consider uploading new books to these sources to make knowledge accessibl
 
 ## PC Tools - Instant file search on Windows
 
-[Everything](https://www.voidtools.com/downloads/) indexes your whole drive and finds any file as you type.
+- [Everything](https://www.voidtools.com/downloads/) indexes your whole drive and finds any file as you type.
 
 ---
 
@@ -26,6 +26,6 @@ Always consider uploading new books to these sources to make knowledge accessibl
 
 - ⭐ [V2rayN client](https://github.com/2dust/v2rayN/releases) - Most-have client for using Paid/Free V2ray subscriptions. (Windows-Linux)
 - ⭐ [V2rayNG client](https://github.com/2dust/v2rayNG/releases) - Most-have client for using Paid/Free V2ray subscriptions. (Android)
-[Free VPN](https://t.me/fishtailfornow/10127) - A post in my telegram channel recommending some of the free ways to have free access to internet.
+- [Free VPN](https://t.me/fishtailfornow/10127) - A post in my telegram channel recommending some of the free ways to have free access to internet.
 
 ---
