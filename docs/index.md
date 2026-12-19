@@ -3,6 +3,7 @@
 *Posts of My Life* everything that postpones my suicide.
 
 ⭐ [Telegram Channel](https://t.me/fishtailfornow) - My Telegram channel. Posting what i would have loved to be shared with myself.
+
 This is my version of FMHY.net 
 
 ---
@@ -42,7 +43,7 @@ Always consider uploading new books to these sources to make knowledge accessibl
 ### Download torrents via IDM
 
 - ⭐ [Seedr](https://www.seedr.cc/) - Free Leecher. 2gb per file.
-- **PAID** [MMDLeecherbot](t.me/MMDLeecherbot)
+- **PAID** [MMDLeecherbot](https://t.me/MMDLeecherbot)
   
 ---
 
@@ -57,6 +58,6 @@ Always consider uploading new books to these sources to make knowledge accessibl
 ## Movies & Series
 
 - [DonyayeSerial](https://donyayeserial-new1.top/) - IR access only. No Censoring. Persian soft-sub.
-- [FilmMovieBot](t.me/FileMovieBot) - Telegram Bot. Great Archive.
+- [FilmMovieBot](https://t.me/FileMovieBot) - Telegram Bot. Great Archive.
 
 ---
