@@ -3,6 +3,7 @@
 *Posts of My Life* everything that postpones my suicide.
 
 ⭐ [Telegram Channel](https://t.me/fishtailfornow) - My Telegram channel. Posting what i would have loved to be shared with myself.
+This is my version of FMHY.net 
 
 ---
 
