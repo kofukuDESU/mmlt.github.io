@@ -12,8 +12,8 @@ This is my version of FMHY.net
 - ⭐ [Z-Library](https://z-library.sk/)
 - ⭐ [Libgen](https://libgen.li/)
 - [WeLib](https://welib.gl/) — Anna's Archive copycat
-- **PAID** [Ebookrally](https://ebookrally.ir/) - Purchasing books unavailable for free download.
-- **PAID** [Copify](https://copify.ir/) - Purchasing books unavailable for free download. mostly cheaper than Ebookrally.
+- **PAID** - [Ebookrally](https://ebookrally.ir/) - Purchasing books unavailable for free download.
+- **PAID** - [Copify](https://copify.ir/) - Purchasing books unavailable for free download. mostly cheaper than Ebookrally.
 
 Always consider uploading new books to these sources to make knowledge accessible for all.
 
@@ -38,6 +38,11 @@ Always consider uploading new books to these sources to make knowledge accessibl
 
 - ⭐ [QBittorrent](https://www.qbittorrent.org/download) Torrent Download Client.
 - [Jackett](https://github.com/qbittorrent/search-plugins/wiki/How-to-configure-Jackett-plugin) Jackett plugin for searching torrent via qbittorrent.
+
+### Download torrents via IDM
+
+- ⭐ [Seedr](https://www.seedr.cc/) - Free Leecher. 2gb per file.
+- **PAID** [MMDLeecherbot](t.me/MMDLeecherbot)
   
 ---
 
@@ -46,3 +51,12 @@ Always consider uploading new books to these sources to make knowledge accessibl
 - [FMHY](https://fmhy.net/) - The largest collection of free stuff on the internet!
 - [Unblockit](https://unblockit.pages.dev/) Proxy Access to Torrent Websites.
 - [Open-Slum](https://open-slum.org/) Tracking public availability status for shadow library services.
+
+---
+
+## Movies & Series
+
+- [DonyayeSerial](https://donyayeserial-new1.top/) - IR access only. No Censoring. Persian soft-sub.
+- [FilmMovieBot](t.me/FileMovieBot) - Telegram Bot. Great Archive.
+
+---
